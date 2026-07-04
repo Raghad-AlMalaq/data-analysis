@@ -108,14 +108,6 @@ These visualizations help summarize the dataset and reveal important trends.
 
 ---
 
-## Team Contributions
-
-### Raghad
-
-* Dataset slicing
-
-### Rimas
-
 * Handling missing values
 
   * `isnull()`
@@ -174,15 +166,5 @@ The analysis provides insights into:
 3. Run the notebook cells in order.
 
 ---
-
-## Authors
-
-* Raghad Al Malaq
-* Rimas
-* Rana
-
----
-
-## License
 
 This project was developed for educational purposes as part of a Data Science course.
